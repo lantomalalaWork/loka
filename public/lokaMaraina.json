@@ -1,0 +1,19 @@
+{
+  "loka_maraina": [
+    {"name":"Vary amin'anana maivana","ingredient":["vary","anana","sira"]},
+    {"name":"Atody endasina sy anana","ingredient":["atody","anana","sira"]},
+    {"name":"Trondro kely sy vary","ingredient":["trondro","vary","sira"]},
+    {"name":"Voatavo sy anana maivana","ingredient":["voatavo","anana","sira"]},
+    {"name":"Voankazo sy yaourt","ingredient":["paisy","akondro","yaourt"]},
+    {"name":"Ovy maivana sy anana","ingredient":["ovy","anana","sira"]},
+    {"name":"Vary amin'ny voanjobory sy anana","ingredient":["vary","voanjobory","anana","sira"]},
+    {"name":"Kitoza sy vary amin'anana","ingredient":["kitoza","vary","anana","sira"]},
+    {"name":"Trondro maina sy anana","ingredient":["trondro maina","anana","sira"]},
+    {"name":"Atody sy voatabia maivana","ingredient":["atody","voatabia","sira"]},
+    {"name":"Vary sy karaoty maivana","ingredient":["vary","karaoty","sira"]},
+    {"name":"Henakisoa kely sy vary amin'anana","ingredient":["henakisoa kely","vary","anana","sira"]},
+    {"name":"Voanjobory sy voatavo maivana","ingredient":["voanjobory","voatavo","sira"]},
+    {"name":"Kitoza sy voatavo sy anana","ingredient":["kitoza","voatavo","anana","sira"]},
+    {"name":"Trondro kely sy voankazo","ingredient":["trondro kely","voankazo","sira"]}
+  ]
+}

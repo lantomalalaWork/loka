@@ -1,0 +1,295 @@
+{
+  "loka_misy_hena": [
+    {
+      "name": "Hen'omby ritra",
+      "ingredient": ["hen'omby", "sira", "menaka", "tongolo"]
+    },
+    {
+      "name": "Henakisoa ritra",
+      "ingredient": ["henakisoa", "sira", "menaka", "tongolo"]
+    },
+    {
+      "name": "Akoho ritra",
+      "ingredient": ["akoho", "sira", "menaka", "tongolo"]
+    },
+    {
+      "name": "Trondro endasina",
+      "ingredient": ["trondro", "menaka", "sira", "sakay"]
+    },
+    {
+      "name": "Trondro amin'ny voatabia",
+      "ingredient": ["trondro", "voatabia", "tongolo", "sakay"]
+    },
+    {
+      "name": "Tsaramaso sy henakisoa",
+      "ingredient": ["tsaramaso", "henakisoa", "tongolo", "sakay"]
+    },
+    {
+      "name": "Tsaramaso sy hen'omby",
+      "ingredient": ["tsaramaso", "hen'omby", "tongolo", "sakay"]
+    },
+    {
+      "name": "Voanjobory sy henakisoa",
+      "ingredient": ["voanjobory", "henakisoa", "tongolo"]
+    },
+    {
+      "name": "Voanjobory sy hen'omby",
+      "ingredient": ["voanjobory", "hen'omby", "tongolo"]
+    },
+    {
+      "name": "Ravitoto sy henakisoa",
+      "ingredient": ["ravitoto", "henakisoa", "tongolo", "menaka"]
+    },
+    {
+      "name": "Ravitoto sy patsa",
+      "ingredient": ["ravitoto", "patsa", "tongolo"]
+    },
+    {
+      "name": "Hen'omby sy ovy",
+      "ingredient": ["hen'omby", "ovy", "sira", "menaka"]
+    },
+    {
+      "name": "Akoho sy ovy",
+      "ingredient": ["akoho", "ovy", "sira", "menaka"]
+    },
+    {
+      "name": "Henakisoa sy ovy",
+      "ingredient": ["henakisoa", "ovy", "sira", "menaka"]
+    },
+    {
+      "name": "Trondro sy ovy",
+      "ingredient": ["trondro", "ovy", "sira", "menaka"]
+    },
+    {
+      "name": "Trondro maina sy sakay",
+      "ingredient": ["trondro maina", "sakay", "sira"]
+    },
+    {
+      "name": "Sardine amin'ny voatabia",
+      "ingredient": ["sardine", "voatabia", "tongolo"]
+    },
+    {
+      "name": "Sardine sy tongolo",
+      "ingredient": ["sardine", "tongolo", "sakay"]
+    },
+    { "name": "Makamba endasina", "ingredient": ["makamba", "menaka", "sira"] },
+    { "name": "Patsa sy anana", "ingredient": ["patsa", "anana", "sira"] },
+    {
+      "name": "Angivy sy henakisoa",
+      "ingredient": ["angivy", "henakisoa", "sira"]
+    },
+    {
+      "name": "Voatavo sy henakisoa",
+      "ingredient": ["voatavo", "henakisoa", "sira"]
+    },
+    {
+      "name": "Brèdes mafana sy hen'omby",
+      "ingredient": ["brèdes mafana", "hen'omby", "menaka"]
+    },
+    {
+      "name": "Brèdes mafana sy patsa",
+      "ingredient": ["brèdes mafana", "patsa", "menaka"]
+    },
+    {
+      "name": "Kabaro sy henakisoa",
+      "ingredient": ["kabaro", "henakisoa", "sira"]
+    },
+    {
+      "name": "Kabaro sy trondro maina",
+      "ingredient": ["kabaro", "trondro maina", "sakay"]
+    },
+    {
+      "name": "Henakisoa sy anana",
+      "ingredient": ["henakisoa", "anana", "tongolo"]
+    },
+    { "name": "Akoho sy anana", "ingredient": ["akoho", "anana", "tongolo"] },
+    {
+      "name": "Hen'omby sy anana",
+      "ingredient": ["hen'omby", "anana", "tongolo"]
+    },
+    { "name": "Trondro sy anana", "ingredient": ["trondro", "anana", "sira"] },
+    {
+      "name": "Trondro sy petsay",
+      "ingredient": ["trondro", "petsay", "sira"]
+    },
+    {
+      "name": "Trondro sy laisoa",
+      "ingredient": ["trondro", "laisoa", "sira"]
+    },
+    {
+      "name": "Sardine sy anana",
+      "ingredient": ["sardine", "anana", "tongolo"]
+    },
+    {
+      "name": "Sardine sy petsay",
+      "ingredient": ["sardine", "petsay", "tongolo"]
+    },
+    {
+      "name": "Sardine sy laisoa",
+      "ingredient": ["sardine", "laisoa", "tongolo"]
+    },
+    {
+      "name": "Makamba sy voatabia",
+      "ingredient": ["makamba", "voatabia", "sakay"]
+    },
+    {
+      "name": "Patsa sy voatabia",
+      "ingredient": ["patsa", "voatabia", "tongolo"]
+    },
+    { "name": "Patsa sy petsay", "ingredient": ["patsa", "petsay", "tongolo"] },
+    { "name": "Patsa sy laisoa", "ingredient": ["patsa", "laisoa", "tongolo"] },
+    {
+      "name": "Hen'omby sy voatabia",
+      "ingredient": ["hen'omby", "voatabia", "tongolo"]
+    },
+    {
+      "name": "Henakisoa sy voatabia",
+      "ingredient": ["henakisoa", "voatabia", "tongolo"]
+    },
+    {
+      "name": "Akoho sy voatabia",
+      "ingredient": ["akoho", "voatabia", "tongolo"]
+    },
+    {
+      "name": "Hen'omby sy karaoty",
+      "ingredient": ["hen'omby", "karaoty", "sira"]
+    },
+    {
+      "name": "Henakisoa sy karaoty",
+      "ingredient": ["henakisoa", "karaoty", "sira"]
+    },
+    { "name": "Akoho sy karaoty", "ingredient": ["akoho", "karaoty", "sira"] },
+    {
+      "name": "Hen'omby sy tsaramaso",
+      "ingredient": ["hen'omby", "tsaramaso", "sira"]
+    },
+    {
+      "name": "Henakisoa sy tsaramaso",
+      "ingredient": ["henakisoa", "tsaramaso", "sira"]
+    },
+    {
+      "name": "Akoho sy tsaramaso",
+      "ingredient": ["akoho", "tsaramaso", "sira"]
+    },
+    {
+      "name": "Hen'omby sy voanjobory",
+      "ingredient": ["hen'omby", "voanjobory", "sira"]
+    },
+    {
+      "name": "Henakisoa sy voanjobory",
+      "ingredient": ["henakisoa", "voanjobory", "sira"]
+    },
+    {
+      "name": "Akoho sy voanjobory",
+      "ingredient": ["akoho", "voanjobory", "sira"]
+    },
+    {
+      "name": "Hen'omby sy angivy",
+      "ingredient": ["hen'omby", "angivy", "sira"]
+    },
+    {
+      "name": "Henakisoa sy angivy",
+      "ingredient": ["henakisoa", "angivy", "sira"]
+    },
+    { "name": "Akoho sy angivy", "ingredient": ["akoho", "angivy", "sira"] },
+    {
+      "name": "Hen'omby sy voatavo",
+      "ingredient": ["hen'omby", "voatavo", "sira"]
+    },
+    {
+      "name": "Henakisoa sy voatavo",
+      "ingredient": ["henakisoa", "voatavo", "sira"]
+    },
+    { "name": "Akoho sy voatavo", "ingredient": ["akoho", "voatavo", "sira"] },
+    {
+      "name": "Hen'omby sy brèdes",
+      "ingredient": ["hen'omby", "brèdes mafana", "menaka"]
+    },
+    {
+      "name": "Henakisoa sy brèdes",
+      "ingredient": ["henakisoa", "brèdes mafana", "menaka"]
+    },
+    {
+      "name": "Akoho sy brèdes",
+      "ingredient": ["akoho", "brèdes mafana", "menaka"]
+    },
+    {
+      "name": "Trondro sy voatavo",
+      "ingredient": ["trondro", "voatavo", "sira"]
+    },
+    {
+      "name": "Trondro sy angivy",
+      "ingredient": ["trondro", "angivy", "sira"]
+    },
+    {
+      "name": "Trondro sy karaoty",
+      "ingredient": ["trondro", "karaoty", "sira"]
+    },
+    {
+      "name": "Trondro sy tsaramaso",
+      "ingredient": ["trondro", "tsaramaso", "sira"]
+    },
+    {
+      "name": "Trondro sy voanjobory",
+      "ingredient": ["trondro", "voanjobory", "sira"]
+    }
+  ],
+  "loka_tsy_misy_hena": [
+    { "name": "Atody endasina", "ingredient": ["atody", "menaka", "sira"] },
+    {
+      "name": "Atody amin'ny voatabia",
+      "ingredient": ["atody", "voatabia", "sira", "tongolo"]
+    },
+    { "name": "Atody sy tongolo", "ingredient": ["atody", "tongolo", "sira"] },
+    { "name": "Tsaramaso", "ingredient": ["tsaramaso", "sira", "sakay"] },
+    { "name": "Voanjobory", "ingredient": ["voanjobory", "sira", "menaka"] },
+    {
+      "name": "Anana sy voatabia",
+      "ingredient": ["anana", "voatabia", "sira"]
+    },
+    { "name": "Anamamy", "ingredient": ["anamamy", "sira"] },
+    { "name": "Petsay endasina", "ingredient": ["petsay", "menaka", "sira"] },
+    {
+      "name": "Laisoa sy karaoty",
+      "ingredient": ["laisoa", "karaoty", "sira"]
+    },
+    { "name": "Anana sy voanjo", "ingredient": ["anana", "voanjo", "sira"] },
+    { "name": "Ravitoto tsotra", "ingredient": ["ravitoto", "sira"] },
+    { "name": "Ovy endasina", "ingredient": ["ovy", "menaka", "sira"] },
+    {
+      "name": "Ovy amin'ny voatabia",
+      "ingredient": ["ovy", "voatabia", "sira"]
+    },
+    {
+      "name": "Karaoty sy tsaramaso",
+      "ingredient": ["karaoty", "tsaramaso", "sira"]
+    },
+    { "name": "Karaoty sy anana", "ingredient": ["karaoty", "anana", "sira"] },
+    { "name": "Voatavo sy anana", "ingredient": ["voatavo", "anana", "sira"] },
+    { "name": "Brèdes mafana", "ingredient": ["brèdes mafana", "sira"] },
+    {
+      "name": "Katsaka sy voanjo",
+      "ingredient": ["katsaka", "voanjo", "sira"]
+    },
+    { "name": "Katsaka sy anana", "ingredient": ["katsaka", "anana", "sira"] },
+    { "name": "Kabaro", "ingredient": ["kabaro", "sira"] },
+    { "name": "Anana sy atody", "ingredient": ["anana", "atody", "sira"] },
+    { "name": "Petsay sy atody", "ingredient": ["petsay", "atody", "sira"] },
+    { "name": "Laisoa sy atody", "ingredient": ["laisoa", "atody", "sira"] },
+    { "name": "Anamamy sy atody", "ingredient": ["anamamy", "atody", "sira"] },
+    {
+      "name": "Tsaramaso sy anana",
+      "ingredient": ["tsaramaso", "anana", "sira"]
+    },
+    {
+      "name": "Voanjobory sy anana",
+      "ingredient": ["voanjobory", "anana", "sira"]
+    },
+    { "name": "Ovy sy anana", "ingredient": ["ovy", "anana", "sira"] },
+    { "name": "Karaoty sy ovy", "ingredient": ["karaoty", "ovy", "sira"] },
+    { "name": "Karaoty sy atody", "ingredient": ["karaoty", "atody", "sira"] },
+    { "name": "Atody sy anana", "ingredient": ["atody", "anana", "sira"] },
+    { "name": "Atody sy petsay", "ingredient": ["atody", "petsay", "sira"] },
+    { "name": "Atody sy laisoa", "ingredient": ["atody", "laisoa", "sira"] }
+  ]
+}
